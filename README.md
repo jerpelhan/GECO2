@@ -2,7 +2,14 @@
 
 ## 🚀 GeCo3 is out!
 
-[![GeCo3 - Open-vocabulary object counting](geco3-banner.jpg)](https://github.com/jerpelhan/GECO3)
+<p align="center">
+  <a href="https://github.com/jerpelhan/GECO3">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="geco3-banner-dark.jpg">
+      <img src="geco3-banner.jpg" width="100%" alt="GeCo3 - Open-Vocabulary Object Counting">
+    </picture>
+  </a>
+</p>
 
 We have redesigned the dense queries in GeCo2 and extended the method to open-vocabulary object counting. You can now count objects using **text, visual exemplars or both**.
 
