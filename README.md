@@ -1,5 +1,15 @@
 # GeCo2 - Generalized-Scale Object Counting with Gradual Query Aggregation
 
+## 🚀 GeCo3 is out!
+
+[![GeCo3 - Open-vocabulary object counting](geco3-banner.jpg)](https://github.com/jerpelhan/GECO3)
+
+We have redesigned the dense queries in GeCo2 and extended the method to open-vocabulary object counting. You can now count objects using **text, visual exemplars or both**.
+
+👉 **[TRY GeCo3 ONLINE](https://huggingface.co/spaces/jerpelhan/GECO3)** &nbsp;&nbsp;&nbsp; **[GeCo3 on GitHub](https://github.com/jerpelhan/GECO3)**
+
+---
+
 > Official repository of **GeCo2**  
 > 🏆 **Accepted to AAAI 2026**  
 > 📄 Paper: [GeCo2 PDF](https://arxiv.org/pdf/2511.08048)
